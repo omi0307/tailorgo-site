@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact TailorGo | Book a Fitting (Central London Tailor)</title>
+  <meta name="description" content="Book a fitting with TailorGo — a Central London tailor for suit alterations, clothing alterations and bespoke menswear. Send details and we’ll confirm availability." />
+  <link rel="canonical" href="https://example.com/contact/" />
+  <meta name="robots" content="index,follow" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact TailorGo",
+    "url": "https://example.com/contact/",
+    "isPartOf": {"@type":"WebSite","name":"TailorGo","url":"https://example.com/"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span class="brand-name">TailorGo</span>
+          <span class="brand-tag">Central London tailoring</span>
+        </span>
+      </a>
+      <nav class="menu" aria-label="Primary">
+        <a href="/bespoke-tailoring-men/">Bespoke tailoring (men)</a>
+        <a href="/alterations-repairs/">Alterations & repairs</a>
+        <a href="/central-london/">Central London</a>
+        <a href="/contact/" aria-current="page">Contact</a>
+        <a class="cta" href="#book">Book a fitting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">Contact • Central London only • By appointment</div>
+          <h1 class="h1">Book a fitting</h1>
+          <p class="lead">Tell us what you need and when you need it. We’ll confirm the best Central London appointment time and location.</p>
+          <div class="pills">
+            <span class="pill">Tailor Central London</span>
+            <span class="pill">Suit alterations London</span>
+            <span class="pill">Tailor near me</span>
+          </div>
+          <div class="card tile" style="margin-top:16px">
+            <h2>Direct contact</h2>
+            <p class="muted" style="margin:0">Email: <a href="mailto:hello@tailorgo.co.uk">hello@tailorgo.co.uk</a></p>
+            <p class="muted" style="margin:6px 0 0">Phone: <a href="tel:+442000000000">+44 20 0000 0000</a></p>
+            <p class="muted" style="margin:6px 0 0">Service area: Central London (Zone 1)</p>
+          </div>
+        </div>
+
+        <aside class="card hero-card" id="book">
+          <div class="badge">High intent booking</div>
+          <h2>Request an appointment</h2>
+          <form class="form" method="post" action="#">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="alterations">Alterations & repairs</option>
+                <option value="bespoke">Bespoke tailoring (men)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="area">Nearest Central London area</label>
+              <input id="area" name="area" placeholder="e.g. Mayfair / Soho / City" />
+            </div>
+            <div class="field">
+              <label for="deadline">Deadline (if any)</label>
+              <input id="deadline" name="deadline" placeholder="e.g. 21 Feb" />
+            </div>
+            <div class="field">
+              <label for="details">Details</label>
+              <textarea id="details" name="details" placeholder="What garment(s), what’s wrong with the fit, and what you want it to look like."></textarea>
+            </div>
+            <button class="cta" type="submit">Send request</button>
+            <p class="muted" style="margin:10px 0 0;font-size:13px">Static demo form. Connect to email/CRM when deploying.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="card tile">
+          <h2>What to bring</h2>
+          <ul class="list">
+            <li><strong>The garment(s)</strong><br><small>Bring the full suit if it’s a suit.</small></li>
+            <li><strong>Shoes</strong><br><small>Especially for trouser hems.</small></li>
+            <li><strong>Any reference</strong><br><small>Photos of the fit you want help us move faster.</small></li>
+          </ul>
+        </div>
+        <div class="card tile">
+          <h2>Internal links</h2>
+          <div class="hero-actions">
+            <a class="ghost" href="/alterations-repairs/">Alterations & repairs</a>
+            <a class="ghost" href="/bespoke-tailoring-men/">Bespoke tailoring (men)</a>
+            <a class="ghost" href="/central-london/">Central London coverage</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="muted">© <span id="y"></span> TailorGo • <a href="/">Home</a></div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
